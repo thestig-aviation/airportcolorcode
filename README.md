@@ -37,15 +37,15 @@ Calculates UK/European colour state from a **table-driven** threshold lookup (`_
 ### example: freezing rain in iwwxm:
 ```bash
 <iwxxm:changeForecast>
-<iwxxm:MeteorologicalAerodromeForecast changeIndicator="PROBABILITY_30_TEMPORARY_FLUCTUATIONS" cloudAndVisibilityOK="false" gml:id="uuid.f24aeb38-1aec-4a25-b773-f95d6d5e142d">
-<iwxxm:phenomenonTime>
-<gml:TimePeriod gml:id="uuid.60ca907f-1e48-4967-b506-994fac526f0a">
-<gml:beginPosition>2026-12-09T05:00:00Z</gml:beginPosition>
-<gml:endPosition>2026-12-09T12:00:00Z</gml:endPosition>
-</gml:TimePeriod>
-</iwxxm:phenomenonTime>
-<iwxxm:weather xlink:href="http://codes.wmo.int/306/4678/-FZRA"/>
-</iwxxm:MeteorologicalAerodromeForecast>
+  <iwxxm:MeteorologicalAerodromeForecast changeIndicator="PROBABILITY_30_TEMPORARY_FLUCTUATIONS" cloudAndVisibilityOK="false" gml:id="uuid.f24aeb38-1aec-4a25-b773-f95d6d5e142d">
+    <iwxxm:phenomenonTime>
+      <gml:TimePeriod gml:id="uuid.60ca907f-1e48-4967-b506-994fac526f0a">
+        <gml:beginPosition>2026-12-09T05:00:00Z</gml:beginPosition>
+        <gml:endPosition>2026-12-09T12:00:00Z</gml:endPosition>
+      </gml:TimePeriod>
+    </iwxxm:phenomenonTime>
+    <iwxxm:weather xlink:href="http://codes.wmo.int/306/4678/-FZRA"/>
+  </iwxxm:MeteorologicalAerodromeForecast>
 </iwxxm:changeForecast>
 ```
 
