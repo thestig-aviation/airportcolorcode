@@ -34,8 +34,8 @@ Calculates UK/European colour state from a **table-driven** threshold lookup (`_
 | `AMB` | < 300 ft | < 1.6 km |
 | `RED` | < 200 ft | < 0.8 km |
 
-###
-example: freezing rain in iwwxm:
+### example: freezing rain in iwwxm:
+```bash
 <iwxxm:changeForecast>
 <iwxxm:MeteorologicalAerodromeForecast changeIndicator="PROBABILITY_30_TEMPORARY_FLUCTUATIONS" cloudAndVisibilityOK="false" gml:id="uuid.f24aeb38-1aec-4a25-b773-f95d6d5e142d">
 <iwxxm:phenomenonTime>
@@ -47,6 +47,7 @@ example: freezing rain in iwwxm:
 <iwxxm:weather xlink:href="http://codes.wmo.int/306/4678/-FZRA"/>
 </iwxxm:MeteorologicalAerodromeForecast>
 </iwxxm:changeForecast>
+```
 
 ### Map
 
